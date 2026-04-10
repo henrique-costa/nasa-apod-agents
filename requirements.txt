@@ -1,0 +1,23 @@
+# IMPORTANTE: Requer Python >=3.10,<3.14 (use Python 3.12 — py -3.12 -m venv .venv)
+streamlit>=1.32.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# LLM provider
+groq>=0.9.0
+
+# Framework 1: Agno
+agno>=1.0.0
+
+# Framework 2: LangChain
+langchain>=0.3.0
+langchain-groq>=1.1.1
+
+# Framework 3: CrewAI
+crewai>=0.86.0
+
+# Framework 4: SmolAgents
+smolagents>=1.20.0
+
+# Shared transitive dep — teto para evitar conflito com CrewAI
+litellm>=1.50.0,<1.74.9
